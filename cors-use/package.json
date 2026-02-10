@@ -1,0 +1,17 @@
+{
+  "name": "cors-use",
+  "version": "1.0.0",
+  "description": "Cors implementation",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "cors"
+  ],
+  "author": "Koushik Saha",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}

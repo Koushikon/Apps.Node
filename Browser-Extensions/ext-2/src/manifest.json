@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Web fetch User Data Extension",
+  "version": "1.0.0",
+  "description": "An extension that fetches and displays user data.",
+  "action": {
+    "default_popup": "index.html",
+    "default_icon": "favicon.ico"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "permissions": [
+    "storage",
+    "alarms"
+  ],
+  "host_permissions": [
+    "https://jsonplaceholder.typicode.com/*"
+  ]
+}

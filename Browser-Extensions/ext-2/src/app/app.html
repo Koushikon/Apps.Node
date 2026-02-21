@@ -1,0 +1,16 @@
+<div class="main">
+  <h2>Background Data</h2>
+
+  @if (users.length > 0) {
+  <ul>
+    @for (user of users; track user.id) {
+    <li>
+      <strong>{{ user.name }}</strong><br>
+      <small>{{ user.email }}</small>
+    </li>
+    }
+  </ul>
+  } @else {
+  <p>Waiting for background task to fetch data...</p>
+  }
+</div>
